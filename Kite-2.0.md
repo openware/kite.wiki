@@ -1,1 +1,1 @@
-# Kite 2.0 specifications
+## Specifications
