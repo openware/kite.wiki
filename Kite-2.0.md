@@ -26,4 +26,4 @@ For example, all the manifests used by a BOSH deployment should be placed into t
 
 Module installation flow is:
 - `kite module init *name*` to clone the module over git and create a `vars.*module*.yml` which the user would fill in afterwards
-- `kite module apply` to parse all the modules and their vars, rendering files afterwards
+- `kite module render *name*` to parse all the modules and their vars, rendering files afterwards
