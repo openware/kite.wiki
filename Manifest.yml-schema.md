@@ -1,7 +1,9 @@
 
 ```yaml
-name: Bosh-Concourse Stack
-description: This stck deploy an entire bosh concourse
+name: The name of the module (required)
+version: A SemVer 2 version (required)
+description: A single-sentence description of this project (optional)
+home: The URL of this project's home page (optional)
 
 # kite init github.com/rubykube/bosh-concourse.git -i
 # clone repo
