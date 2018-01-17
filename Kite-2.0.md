@@ -5,7 +5,7 @@ Kite 2.0 introduces new project structure, allowing to use multiple environments
 ### New changes
 
 Differences in changes are:
-- `config/cloud.yml` is now similar to Rails' `config/database.yml`, it only contains credentials for each environment
+- `config/cloud.yml` is now similar to Rails `config/database.yml`, it only contains credentials for each environment
 - environments(e.g. production, development, stage etc.) are separate workspaces which contain their own modules, credentials and variables. Environments are stored in `config/environments/*environment_name*`
 - Most of the code from `tpl/` is moved into separate kite modules(similar to [Terraform ones](https://www.terraform.io/docs/modules/index.html))
 
